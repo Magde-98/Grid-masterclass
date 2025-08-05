@@ -1,0 +1,529 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  background-color: #f6f7f8;
+  color: #333;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 400;
+  font-family: "Arvo", serif;
+}
+
+a {
+  color: #27B9C2;
+  text-decoration: none;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, auto);
+  grid-gap: 0;
+  grid-template-areas:
+    "iphone iphone LearMore LearMore"
+    "KeyBoard Imac Imac Icloud"
+    "Games UX UX Icloud"
+    "Twitter Popular TV TV";
+  margin: auto;
+}
+
+/* ========== iPhone Section ========== */
+.iphone {
+  grid-area: iphone;
+  background-color: #FFFFFF;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px 0;
+  gap: 30px;
+}
+
+.iphone .text {
+  flex: 1;
+  color: #333;
+}
+
+.iphone .text span {
+  font-size: 12px;
+  font-weight: 700;
+  font-family: "Montserrat", sans-serif;
+  line-height: 20px;
+  color: #9FA3A7;
+  display: block;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.iphone .text h3 {
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 32px;
+  margin: 0 0 20px;
+}
+
+.iphone .text p {
+  font-size: 14px;
+  line-height: 26px;
+  color: #9FA3A7;
+  margin: 0;
+}
+
+.iphone .logo-iPhone {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.iphone .logo-iPhone img {
+  max-width: 260px;
+  height: auto;
+}
+
+
+/* =========end iphone============ */
+/* =========start LearMore======== */
+.LearMore {
+  grid-area: LearMore;
+  background: #F7F8F9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+
+.LearMore span {
+  color: #9FA3A7;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.LearMore h1 {
+  color: #333333;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 60px;
+  margin: 10px 0px 5px;
+
+}
+
+.LearMore a {
+  color: #27B9C2;
+  font-weight: 400;
+  text-decoration: underline solid rgb(39, 185, 194);
+
+}
+
+/* ========end LearMore=============== */
+/* ========start KeyBoard============= */
+.KeyBoard {
+  grid-area: KeyBoard;
+  background-color: #F05638;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  z-index: 1;
+}
+
+.KeyBoard img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 25px;
+}
+
+.KeyBoard .text h3 {
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 32px;
+  margin: 10px 0px 20px;
+  color: #FFFBFB;
+}
+
+.KeyBoard .text a {
+  font-size: 12px;
+  font-weight: 700;
+  color: #FFC80A;
+  text-decoration: none;
+  letter-spacing: 2.4px;
+  text-transform: uppercase;
+}
+
+/* =======end KeyBoard============ */
+/* =======stert Imac============== */
+.Imac {
+  grid-area: Imac;
+  background-color: #f7f8f9;
+  padding: 68px 30.25px 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.Imac .left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.Imac .left .title {
+  padding-left: 55px;
+}
+
+.Imac .left span {
+  font-size: 12px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #9FA3A7;
+  letter-spacing: 2px;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.Imac .left h3 {
+  font-size: 22px;
+  line-height: 32px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.Imac .left img {
+  margin-top: 45px;
+  transform: translateX(-235px);
+  width: 135%;
+  height: auto;
+  display: block;
+}
+
+
+
+.Imac .right {
+  flex: 1;
+  text-align: left;
+}
+
+.Imac .right p {
+  font-size: 14px;
+  line-height: 26px;
+  color: #9FA3A7;
+  margin-bottom: 20px;
+}
+
+.Imac .right a {
+  font-size: 12px;
+  font-weight: 700;
+  color: #27b9c2;
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+
+/* ===========end Imac============ */
+/* =========start Icloud========== */
+.Icloud {
+  grid-area: Icloud;
+  background-color: #8F76BC;
+  padding: 30px 0px 70px !important;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.Icloud .icon-box {
+  background-color: #8166B0;
+  width: 370px;
+  height: 370px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+
+.Icloud .badge {
+  background-color: #8B72B6;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  padding: 5px 13px 5px 30px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  display: inline-block;
+  background-image: url('../images/5bc2f42d5a5ed9663e707e7d_Shape.png');
+  background-repeat: no-repeat;
+  background-position: 8px center;
+  background-size: 14px 14px;
+}
+
+.Icloud .icon-box img {
+  width: 70%;
+  height: auto;
+  margin-bottom: 5px;
+}
+
+.Icloud .icon-box span {
+  font-size: 12px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.Icloud h2 {
+  font-size: 32px;
+  line-height: 36px;
+  font-weight: 700;
+  margin: 5px 0px 10px;
+  color: #fff;
+}
+
+.Icloud p {
+  font-size: 14px;
+  line-height: 26px;
+  color: #fff;
+
+}
+
+.Icloud .button {
+  margin-top: 30px;
+  padding: 18px 28px;
+  border-radius: 50px;
+  background-color: #ffc80a;
+  color: #000;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  text-transform: uppercase;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* =========end Icloud============ */
+/* =========start Games=========== */
+.Games {
+  grid-area: Games;
+  background-color: #F7F8F9;
+  color: #333333;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 20px;
+}
+
+.Games img {
+  max-width: 75%;
+  height: auto;
+  display: block;
+  margin-bottom: 0px;
+  transform: translateX(-25px);
+}
+
+.Games h3 {
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 400;
+  margin: 10px 0px 20px;
+}
+
+.Games a {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  color: #27B9C2;
+  margin: 20px 0px 0px;
+  text-decoration: none;
+}
+
+/* ==========end Games============ */
+/* ==========start UX======== */
+.UX {
+  grid-area: UX;
+  background: #93B6B7;
+  color: white;
+  text-align: center;
+  padding: 60px 40px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.UX .badge {
+  background-color: #FA684F;
+  padding: 4px 10px;
+  font-size: 8px;
+  border-radius: 5px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  display: inline-block;
+  position: absolute;
+  top: 20px;
+  left: 30px;
+}
+
+
+.UX h3 {
+  font-size: 22px;
+  margin-bottom: 5px;
+  font-weight: 700;
+  line-height: 32px;
+  color: white;
+}
+
+.ux-images-wrapper {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  background-image: url('../images/5bc2f42d5a5ed97dab707e7e_UX.png');
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: contain;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.ux-images-wrapper img.ipad {
+  width: 100%;
+  z-index: 1;
+  transform: translateX(-90px);
+  position: relative;
+  bottom: 0;
+}
+
+
+
+
+/* =========end UX========= */
+/* ========start twitter=== */
+.Twitter {
+  grid-area: Twitter;
+  background-color: #38d5f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Twitter .circle {
+  background-color: #35CFED;
+  border-radius: 50%;
+  padding: 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 220px;
+  height: 220px;
+}
+
+.Twitter .circle img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+.Twitter .circle h3 {
+  font-size: 18px;
+  line-height: 26px;
+  color: #fff;
+}
+
+
+/* =======end twitter===== */
+/* =======start popular==== */
+.Popular {
+  grid-area: Popular;
+  background-color: #F7F8F9;
+  color: #333;
+  text-align: center;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.Popular .badge {
+  background-color: #7BC424;
+  color: #FFFFFF;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Popular h3 {
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* =======end popular===== */
+.TV {
+  grid-area: TV;
+  background-color: #2C2C2C;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 37px;
+  gap: 30px;
+}
+
+.TV .left-img img {
+  max-width: 85%;
+  height: auto;
+  margin-right: 40px;
+  display: block;
+}
+
+.TV .left-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.TV .text-right {
+  flex: 1;
+  color: #ffffff;
+}
+
+.TV .text-right h3 {
+  font-size: 22px;
+  line-height: 32px;
+  margin: 10px 0px 20px;
+}

@@ -1,0 +1,256 @@
+@media (max-width: 767px) {
+    .container {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "LearMore"
+            "iphone"
+            "KeyBoard"
+            "Games"
+            "Imac"
+            "Twitter"
+            "Icloud"
+            "UX"
+            "Popular"
+            "TV";
+        gap: 0;
+    }
+
+    .LearMore,
+    .iphone,
+    .KeyBoard,
+    .Games,
+    .Imac,
+    .Twitter,
+    .Icloud,
+    .UX,
+    .Popular,
+    .TV {
+        width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+        box-sizing: border-box;
+    }
+
+    /* ======================== */
+    .LearMore {
+        padding: 40px;
+    }
+
+    .LearMore h1 {
+        font-size: 24px;
+        line-height: 36px;
+        margin: 10px 0 10px;
+        text-align: center;
+    }
+
+    .LearMore span {
+        font-size: 10px;
+        letter-spacing: 1px;
+        display: block;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    /* =================== */
+    .iphone .text p {
+        font-size: 13px;
+
+    }
+
+    /* =================== */
+    .KeyBoard {
+        z-index: 0;
+    }
+
+    .KeyBoard img {
+        width: 90%;
+    }
+
+    /* ================= */
+    .Games {
+        background-color: #fff;
+    }
+
+    .Games img {
+        width: 65%;
+    }
+
+    /* =================== */
+    .Imac {
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .Imac .left {
+        width: 100%;
+        align-items: center;
+    }
+
+    .Imac .left .title {
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .Imac .left span {
+        text-align: center;
+        font-size: 11px;
+    }
+
+    .Imac .left h3 {
+        font-size: 20px;
+        line-height: 30px;
+        text-align: center;
+    }
+
+    .Imac .left img {
+        transform: none;
+        width: 100%;
+        max-width: 320px;
+        transform: translateX(-100px);
+        margin-top: 30px;
+    }
+
+    .Imac .right {
+        width: 100%;
+        text-align: center;
+    }
+
+    .Imac .right p {
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .Imac .right a {
+        font-size: 12px;
+        letter-spacing: 1.5px;
+    }
+
+    /* ====================== */
+    .ux-images-wrapper img.ipad {
+        transform: translateX(-70px);
+    }
+
+    /* ====================== */
+
+    img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "LearMore LearMore"
+            "iphone iphone"
+            "KeyBoard Games"
+            "Imac Imac"
+            "Twitter Icloud"
+            "UX Icloud"
+            "Popular Popular"
+            "TV TV";
+    }
+
+    /* =========================== */
+
+    .iphone {
+        flex-direction: row;
+        padding: 30px 0 0;
+    }
+
+    .iphone .text {
+        padding-left: 48px;
+    }
+
+    .iphone .logo-iPhone img {
+        max-width: 80%;
+        margin: 20px auto 0;
+    }
+
+    /* ============================ */
+    .LearMore {
+        padding: 30px 0;
+    }
+
+    .LearMore h1 {
+        font-size: 32px;
+        line-height: 44px;
+    }
+
+    /* ============================ */
+    .KeyBoard,
+    .Games {
+        padding: 30px 0;
+    }
+
+    /* ============================= */
+    .Imac {
+        padding: 40px 0;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .Imac .left img {
+        transform: none;
+        width: 80%;
+        margin: 20px auto 0;
+        transform: translateX(-170px);
+    }
+
+    /* ================================== */
+    .Twitter,
+    .Icloud {
+        padding: 30px 0;
+    }
+
+    /* ==================================== */
+    .UX {
+    padding-top: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+    overflow: hidden;
+    }
+
+    .UX .ux-images-wrapper {
+    flex-grow: 1;
+    position: relative;
+  }
+
+  .ux-images-wrapper img.ipad {
+    width: 110%;
+    max-width: none;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transform: translateX(-60px);
+    z-index: 1;
+  }
+
+    /* ============================ */
+    .Popular {
+        padding: 30px 0;
+    }
+
+    /* ========================== */
+    .TV {
+        padding: 5px 0;
+        flex-direction: row;
+    }
+
+    .TV .left-img img {
+        width: 80%;
+        margin: 20px auto 0;
+    }
+}
